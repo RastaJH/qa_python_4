@@ -86,3 +86,6 @@ class TestBooksCollector:
             collector.add_new_book('Книга2')
             collector.add_book_in_favorites('Книга1')
             assert collector.get_list_of_favorites_books() == ['Книга1']
+ 
+        def test_get_book_genre_positive(self, book_with_genre):
+        assert book_with_genre.get_book_genre('Книга с жанром') == 'Фантастика'
